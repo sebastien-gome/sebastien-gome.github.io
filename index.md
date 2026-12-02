@@ -20,6 +20,9 @@ title: ""
    <p>
     I develop analytical and numerical approaches to understand the statistics and dynamics of chaotic fluid motions, waves and large-scale structures. 
     </p>
+    <p>
+    I am a Junior Research Scientist at the <a href="https://inphyni.univ-cotedazur.eu/research" target="_blank" class="keyword"> Nice Physics Institute (Institut de Physique de Nice), in the out-of-equilibrium and nonlinear physics group.
+    </p>
 </div>
 
 </div>
@@ -28,11 +31,11 @@ title: ""
 
 <div class="intro-text-bottom">
 <br>
-I am a post-doctoral fellow in the Department of Physics at the Technion, working in
+Previously, I was a post-doctoral fellow in the Department of Physics at the Technion, working in
 <a href="https://phsites.technion.ac.il/frishman/" target="_blank" class="keyword">
 Anna Frishman's
 </a> statistical hydrodynamics group on large-scale flows in turbulence.
-Previously, I did my PhD under the supervision of <a href="https://blog.espci.fr/laurette/" target="_blank" class="keyword">  Laurette Tuckerman </a> and <a href="https://warwick.ac.uk/fac/sci/maths/people/staff/dwight_barkley/home_page/" target="_blank" class="keyword">  Dwight Barkley </a> at Sorbonne Université in Paris (at the <a href="https://www.pmmh.espci.fr/-Home-" target="_blank" >PMMH lab  </a>  - ESPCI Paris), on the transition to turbulence in shear flows. 
+Before that, I did my PhD under the supervision of <a href="https://blog.espci.fr/laurette/" target="_blank" class="keyword">  Laurette Tuckerman </a> and <a href="https://warwick.ac.uk/fac/sci/maths/people/staff/dwight_barkley/home_page/" target="_blank" class="keyword">  Dwight Barkley </a> at Sorbonne Université in Paris (at the <a href="https://www.pmmh.espci.fr/-Home-" target="_blank" >PMMH lab  </a>  - ESPCI Paris), on the transition to turbulence in shear flows. 
 I graduated in Mechanical Engineering at Ecole Polytechnique (Paris) and in Aerospace Engineering at ISAE-Supaero (Toulouse). 
 <br>
 <br>
