@@ -21,7 +21,7 @@ title: ""
     I develop analytical and numerical approaches to understand the statistics and dynamics of chaotic fluid motions, waves and large-scale structures. 
     </p>
     <p>
-    I am a Junior Research Scientist at the <a href="https://inphyni.univ-cotedazur.eu/research" target="_blank" class="keyword"> Nice Physics Institute (Institut de Physique de Nice), in the out-of-equilibrium and nonlinear physics group.
+    I am a CNRS Junior Research Scientist at the <a href="https://inphyni.univ-cotedazur.eu/research" target="_blank" class="keyword"> Nice Physics Institute (Institut de Physique de Nice - INPHYNI), in the out-of-equilibrium and nonlinear physics group.
     </p>
 </div>
 
@@ -89,6 +89,7 @@ internal waves, instabilities, transition to turbulence and wave turbulence.
 
 ### Updates
 <ul class="research-updates">
+  <li><strong> December 2026.</strong> I started my new position as a CNRS permanent researcher in INPHYNI in Nice! 
   <li><strong> September 2025.</strong> I received the <a href="https://euromech.org/prizes/young/" class="keyword">Young Scientist Award</a> from the European Mechanics Society, at the 2nd European Fluid Dynamics Conference in Dublin.</li>
   <li><strong> March 2024.</strong> My paper,  <a href="https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/patterns-in-transitional-shear-turbulence-part-2-emergence-and-optimal-wavelength/5A2EBC8F992B3B1A7301747FAE1B7AFB" target="_blank" class="keyword" > Patterns in shear turbulence. Part 2. Emergence and optimal wavelength</a> was Runner-up in the JFM Emerging Scholar Best Paper Prize! </li>
 </ul>
