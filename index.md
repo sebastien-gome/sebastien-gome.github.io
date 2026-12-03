@@ -14,15 +14,14 @@ title: ""
 </div>
 
 <div class="intro-text">
-   <p>
-    I am a theoretical fluid dynamicist, working on turbulence in geophysical systems.
-   </p>  
-   <p>
-    I develop analytical and numerical approaches to understand the statistics and dynamics of chaotic fluid motions, waves and large-scale structures. 
-    </p>
     <p>
     I am a CNRS Research Scientist at the <a href="https://inphyni.univ-cotedazur.eu/research" target="_blank" class="keyword"> Nice Physics Institute (Institut de Physique de Nice - INPHYNI)</a>, in the out-of-equilibrium and nonlinear physics group.
     </p>
+    <p>
+    I am a theoretical fluid dynamicist, working on turbulence in geophysical systems.
+    I develop analytical and numerical approaches to understand the statistics and dynamics of chaotic fluid motions, waves and large-scale structures. 
+    </p>
+    
 </div>
 
 </div>
