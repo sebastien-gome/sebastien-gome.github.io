@@ -7,7 +7,7 @@ permalink: /contact/
 
 Feel free to contact me for any research question:
 
-sebastien.gome   [ at ]  gmail.com
+sebastien.gome   [ at ]  univ-cotedazur.fr
 
 
 ### Links:
